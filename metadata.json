@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix NodeVault EVM Sandbox",
+  "description": "Ethereum EVM sandbox environment with API \u0026 Secret Key management, ETH balance tracking, and on-chain transfer and withdrawal workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
